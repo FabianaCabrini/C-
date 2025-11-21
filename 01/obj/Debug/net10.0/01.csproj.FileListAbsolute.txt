@@ -1,0 +1,14 @@
+C:\Users\fabia\Documents\Senai\C#\Lista\01\bin\Debug\net10.0\01.exe
+C:\Users\fabia\Documents\Senai\C#\Lista\01\bin\Debug\net10.0\01.deps.json
+C:\Users\fabia\Documents\Senai\C#\Lista\01\bin\Debug\net10.0\01.runtimeconfig.json
+C:\Users\fabia\Documents\Senai\C#\Lista\01\bin\Debug\net10.0\01.dll
+C:\Users\fabia\Documents\Senai\C#\Lista\01\bin\Debug\net10.0\01.pdb
+C:\Users\fabia\Documents\Senai\C#\Lista\01\obj\Debug\net10.0\01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fabia\Documents\Senai\C#\Lista\01\obj\Debug\net10.0\01.AssemblyInfoInputs.cache
+C:\Users\fabia\Documents\Senai\C#\Lista\01\obj\Debug\net10.0\01.AssemblyInfo.cs
+C:\Users\fabia\Documents\Senai\C#\Lista\01\obj\Debug\net10.0\01.csproj.CoreCompileInputs.cache
+C:\Users\fabia\Documents\Senai\C#\Lista\01\obj\Debug\net10.0\01.dll
+C:\Users\fabia\Documents\Senai\C#\Lista\01\obj\Debug\net10.0\refint\01.dll
+C:\Users\fabia\Documents\Senai\C#\Lista\01\obj\Debug\net10.0\01.pdb
+C:\Users\fabia\Documents\Senai\C#\Lista\01\obj\Debug\net10.0\01.genruntimeconfig.cache
+C:\Users\fabia\Documents\Senai\C#\Lista\01\obj\Debug\net10.0\ref\01.dll
